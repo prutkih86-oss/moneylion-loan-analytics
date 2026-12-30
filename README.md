@@ -1,6 +1,11 @@
 # MoneyLion | Lending Analytics
 
-**SQL Server · Power BI · DAX · Deneb (Vega)**
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-414141?style=flat-square)
+![Deneb](https://img.shields.io/badge/Deneb-007AFF?style=flat-square)
+![Vega](https://img.shields.io/badge/Vega-4C78A8?style=flat-square)
+![CSV](https://img.shields.io/badge/CSV-217346?style=flat-square)
 
 **Business question:** Which lead types generate funded applications efficiently, and how do the observed loan outcomes differ between those groups?
 
