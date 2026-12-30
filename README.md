@@ -31,10 +31,13 @@ These findings identify channels and cohorts for further investigation, rather t
 
 ## Dashboard Preview
 
-Dashboard screenshots will be published in the `screenshots/` directory:
+### Marketing Acquisition
 
-- [Marketing Acquisition](screenshots/marketing_acquisition.png) — preview pending upload.
-- [Loan Performance](screenshots/loan_performance.png) — preview pending upload.
+![Marketing Acquisition](screenshots/marketing_acquisition.png)
+
+### Loan Performance
+
+![Loan Performance](screenshots/loan_performance.png)
 
 ## Repository Structure
 
