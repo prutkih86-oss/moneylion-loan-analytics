@@ -1,0 +1,3322 @@
+{
+  "$schema": "https://vega.github.io/schema/vega/v5.json",
+  "width": 1920,
+  "height": 1433,
+  "padding": 0,
+  "autosize": "none",
+  "background": "#F6F3EB",
+  "description": "MoneyLion Hundred Ledger | Loan performance. Channel highlighting is local; portfolio reconciliation remains unfiltered by highlighting. Cohort outcomes are snapshot measures.",
+  "marks": [
+    {
+      "type": "rect",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 0
+          },
+          "y": {
+            "value": 0
+          },
+          "width": {
+            "value": 270
+          },
+          "height": {
+            "value": 1433
+          },
+          "fill": {
+            "value": {
+              "gradient": "linear",
+              "x1": 0,
+              "y1": 0,
+              "x2": 1,
+              "y2": 1,
+              "stops": [
+                {
+                  "offset": 0,
+                  "color": "#204762"
+                },
+                {
+                  "offset": 1,
+                  "color": "#0E2A40"
+                }
+              ]
+            }
+          },
+          "cornerRadius": {
+            "value": 0
+          }
+        }
+      }
+    },
+    {
+      "type": "image",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 135
+          },
+          "y": {
+            "value": 85
+          },
+          "width": {
+            "value": 190
+          },
+          "height": {
+            "value": 78
+          },
+          "align": {
+            "value": "center"
+          },
+          "baseline": {
+            "value": "middle"
+          },
+          "url": {
+            "value": "data:image/png;base64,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"
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 135
+          },
+          "y": {
+            "value": 151
+          },
+          "text": {
+            "value": "MoneyLion"
+          },
+          "font": {
+            "value": "Georgia"
+          },
+          "fontSize": {
+            "value": 28
+          },
+          "fill": {
+            "value": "#FFF5E5"
+          },
+          "fontWeight": {
+            "value": "bold"
+          },
+          "align": {
+            "value": "center"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 135
+          },
+          "y": {
+            "value": 184
+          },
+          "text": {
+            "value": "Analytics"
+          },
+          "font": {
+            "value": "Georgia"
+          },
+          "fontSize": {
+            "value": 28
+          },
+          "fill": {
+            "value": "#FFF5E5"
+          },
+          "fontWeight": {
+            "value": "bold"
+          },
+          "align": {
+            "value": "center"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      }
+    },
+    {
+      "type": "rule",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 25
+          },
+          "y": {
+            "value": 218
+          },
+          "x2": {
+            "value": 245
+          },
+          "y2": {
+            "value": 218
+          },
+          "stroke": {
+            "value": "#49657A"
+          },
+          "strokeWidth": {
+            "value": 1
+          }
+        }
+      }
+    },
+    {
+      "type": "rect",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 23
+          },
+          "y": {
+            "value": 245
+          },
+          "width": {
+            "value": 224
+          },
+          "height": {
+            "value": 64
+          },
+          "fill": {
+            "value": "#163A54"
+          },
+          "cornerRadius": {
+            "value": 8
+          },
+          "stroke": {
+            "value": "#36556B"
+          },
+          "strokeWidth": {
+            "value": 1
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 135
+          },
+          "y": {
+            "value": 277
+          },
+          "text": {
+            "value": "Marketing acquisition"
+          },
+          "font": {
+            "value": "Segoe UI"
+          },
+          "fontSize": {
+            "value": 20
+          },
+          "fill": {
+            "value": "#C4D7E2"
+          },
+          "fontWeight": {
+            "value": 600
+          },
+          "align": {
+            "value": "center"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      }
+    },
+    {
+      "type": "rect",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 23
+          },
+          "y": {
+            "value": 320
+          },
+          "width": {
+            "value": 224
+          },
+          "height": {
+            "value": 64
+          },
+          "fill": {
+            "value": "#356082"
+          },
+          "stroke": {
+            "value": "#557C98"
+          },
+          "strokeWidth": {
+            "value": 1
+          },
+          "cornerRadiusTopLeft": {
+            "value": 0
+          },
+          "cornerRadiusBottomLeft": {
+            "value": 0
+          },
+          "cornerRadiusTopRight": {
+            "value": 8
+          },
+          "cornerRadiusBottomRight": {
+            "value": 8
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 135
+          },
+          "y": {
+            "value": 352
+          },
+          "text": {
+            "value": "Loan performance"
+          },
+          "font": {
+            "value": "Segoe UI"
+          },
+          "fontSize": {
+            "value": 20
+          },
+          "fill": {
+            "value": "#FFFFFF"
+          },
+          "fontWeight": {
+            "value": 600
+          },
+          "align": {
+            "value": "center"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      }
+    },
+    {
+      "type": "rule",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 25
+          },
+          "y": {
+            "value": 414
+          },
+          "x2": {
+            "value": 245
+          },
+          "y2": {
+            "value": 414
+          },
+          "stroke": {
+            "value": "#49657A"
+          },
+          "strokeWidth": {
+            "value": 1
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 30
+          },
+          "y": {
+            "value": 445
+          },
+          "text": {
+            "value": "Highlight lead type"
+          },
+          "font": {
+            "value": "Segoe UI"
+          },
+          "fontSize": {
+            "value": 20
+          },
+          "fill": {
+            "value": "#D6E4ED"
+          },
+          "fontWeight": {
+            "value": 700
+          },
+          "align": {
+            "value": "left"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      }
+    },
+    {
+      "type": "rect",
+      "interactive": true,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 23
+          },
+          "y": {
+            "signal": "470+datum.i*57"
+          },
+          "width": {
+            "value": 224
+          },
+          "height": {
+            "value": 51
+          },
+          "fill": {
+            "signal": "selected===datum.key?'#31566F':'#183A53'"
+          },
+          "cornerRadius": {
+            "value": 7
+          },
+          "cursor": {
+            "value": "pointer"
+          }
+        }
+      },
+      "from": {
+        "data": "filters"
+      },
+      "name": "leadFilter"
+    },
+    {
+      "type": "symbol",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 42
+          },
+          "y": {
+            "signal": "495+datum.i*57"
+          },
+          "size": {
+            "signal": "selected===datum.key?145:85"
+          },
+          "shape": {
+            "value": "circle"
+          },
+          "fill": {
+            "signal": "selected===datum.key?'#F2B47E':'#183A53'"
+          },
+          "stroke": {
+            "value": "#A8C4D7"
+          },
+          "strokeWidth": {
+            "value": 1
+          }
+        }
+      },
+      "from": {
+        "data": "filters"
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 60
+          },
+          "y": {
+            "signal": "495+datum.i*57"
+          },
+          "text": {
+            "field": "label"
+          },
+          "font": {
+            "value": "Segoe UI"
+          },
+          "fontSize": {
+            "value": 20
+          },
+          "fill": {
+            "value": "#F0F5F8"
+          },
+          "fontWeight": {
+            "value": "medium"
+          },
+          "align": {
+            "value": "left"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      },
+      "from": {
+        "data": "filters"
+      }
+    },
+    {
+      "type": "rect",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 300
+          },
+          "y": {
+            "value": 30
+          },
+          "width": {
+            "value": 1590
+          },
+          "height": {
+            "value": 230
+          },
+          "fill": {
+            "value": {
+              "gradient": "linear",
+              "x1": 0,
+              "y1": 0,
+              "x2": 1,
+              "y2": 1,
+              "stops": [
+                {
+                  "offset": 0,
+                  "color": "#102E45"
+                },
+                {
+                  "offset": 1,
+                  "color": "#286087"
+                }
+              ]
+            }
+          },
+          "cornerRadius": {
+            "value": 15
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 334
+          },
+          "y": {
+            "value": 83
+          },
+          "text": {
+            "value": "From funding"
+          },
+          "font": {
+            "value": "Georgia"
+          },
+          "fontSize": {
+            "value": 65
+          },
+          "fill": {
+            "value": "#FFF9ED"
+          },
+          "fontWeight": {
+            "value": "normal"
+          },
+          "align": {
+            "value": "left"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 334
+          },
+          "y": {
+            "value": 155
+          },
+          "text": {
+            "value": "to repayment."
+          },
+          "font": {
+            "value": "Georgia"
+          },
+          "fontSize": {
+            "value": 65
+          },
+          "fill": {
+            "value": "#F2B47E"
+          },
+          "fontWeight": {
+            "value": "normal"
+          },
+          "align": {
+            "value": "left"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 335
+          },
+          "y": {
+            "value": 218
+          },
+          "text": {
+            "value": "Loan status outcomes and cohort-level financial performance."
+          },
+          "font": {
+            "value": "Segoe UI"
+          },
+          "fontSize": {
+            "value": 20
+          },
+          "fill": {
+            "value": "#D8E6EF"
+          },
+          "fontWeight": {
+            "value": "normal"
+          },
+          "align": {
+            "value": "left"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      }
+    },
+    {
+      "type": "rect",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 1195
+          },
+          "y": {
+            "value": 91
+          },
+          "width": {
+            "value": 657
+          },
+          "height": {
+            "value": 112
+          },
+          "fill": {
+            "value": "#356082"
+          },
+          "stroke": {
+            "value": "#557C98"
+          },
+          "strokeWidth": {
+            "value": 1
+          },
+          "cornerRadiusTopLeft": {
+            "value": 0
+          },
+          "cornerRadiusBottomLeft": {
+            "value": 0
+          },
+          "cornerRadiusTopRight": {
+            "value": 8
+          },
+          "cornerRadiusBottomRight": {
+            "value": 8
+          }
+        }
+      }
+    },
+    {
+      "type": "rect",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 1195
+          },
+          "y": {
+            "value": 91
+          },
+          "width": {
+            "value": 3
+          },
+          "height": {
+            "value": 112
+          },
+          "fill": {
+            "value": "#F2B47E"
+          },
+          "cornerRadius": {
+            "value": 0
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 1226
+          },
+          "y": {
+            "value": 147
+          },
+          "text": {
+            "signal": "length(data('leadLater'))?(data('leadLater')[0].net<0?'−$':'$')+format(abs(data('leadLater')[0].net)/1e6,'.2f')+'M':'—'"
+          },
+          "font": {
+            "value": "Cambria"
+          },
+          "fontSize": {
+            "value": 52
+          },
+          "fill": {
+            "value": "#F2B47E"
+          },
+          "fontWeight": {
+            "value": "normal"
+          },
+          "align": {
+            "value": "left"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 1458
+          },
+          "y": {
+            "value": 125
+          },
+          "text": {
+            "value": "Lead"
+          },
+          "font": {
+            "value": "Segoe UI"
+          },
+          "fontSize": {
+            "value": 22
+          },
+          "fill": {
+            "value": "#D8E6EF"
+          },
+          "fontWeight": {
+            "value": 600
+          },
+          "align": {
+            "value": "left"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      }
+    },
+    {
+      "type": "rect",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 300
+          },
+          "y": {
+            "value": 282
+          },
+          "width": {
+            "value": 1590
+          },
+          "height": {
+            "value": 497
+          },
+          "fill": {
+            "value": "#FFFDF8"
+          },
+          "cornerRadius": {
+            "value": 15
+          },
+          "stroke": {
+            "value": "#D9DDD9"
+          },
+          "strokeWidth": {
+            "value": 1
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 326
+          },
+          "y": {
+            "value": 326
+          },
+          "text": {
+            "value": "Loan outcomes"
+          },
+          "font": {
+            "value": "Georgia"
+          },
+          "fontSize": {
+            "value": 39
+          },
+          "fill": {
+            "value": "#17364A"
+          },
+          "fontWeight": {
+            "value": "normal"
+          },
+          "align": {
+            "value": "left"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 1860
+          },
+          "y": {
+            "value": 326
+          },
+          "text": {
+            "value": "Funded loans only · Status at extract, not final default."
+          },
+          "font": {
+            "value": "Segoe UI"
+          },
+          "fontSize": {
+            "value": 18
+          },
+          "fill": {
+            "value": "#415866"
+          },
+          "fontWeight": {
+            "value": "normal"
+          },
+          "align": {
+            "value": "right"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 337
+          },
+          "y": {
+            "value": 389
+          },
+          "text": {
+            "value": "Lead type"
+          },
+          "font": {
+            "value": "Segoe UI"
+          },
+          "fontSize": {
+            "value": 20
+          },
+          "fill": {
+            "value": "#415866"
+          },
+          "fontWeight": {
+            "value": 500
+          },
+          "align": {
+            "value": "left"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 650
+          },
+          "y": {
+            "value": 389
+          },
+          "text": {
+            "value": "Funded"
+          },
+          "font": {
+            "value": "Segoe UI"
+          },
+          "fontSize": {
+            "value": 20
+          },
+          "fill": {
+            "value": "#415866"
+          },
+          "fontWeight": {
+            "value": 500
+          },
+          "align": {
+            "value": "right"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 885
+          },
+          "y": {
+            "value": 389
+          },
+          "text": {
+            "value": "Paid off"
+          },
+          "font": {
+            "value": "Segoe UI"
+          },
+          "fontSize": {
+            "value": 20
+          },
+          "fill": {
+            "value": "#415866"
+          },
+          "fontWeight": {
+            "value": 500
+          },
+          "align": {
+            "value": "right"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 1125
+          },
+          "y": {
+            "value": 389
+          },
+          "text": {
+            "value": "In collection"
+          },
+          "font": {
+            "value": "Segoe UI"
+          },
+          "fontSize": {
+            "value": 20
+          },
+          "fill": {
+            "value": "#415866"
+          },
+          "fontWeight": {
+            "value": 500
+          },
+          "align": {
+            "value": "right"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 1440
+          },
+          "y": {
+            "value": 389
+          },
+          "text": {
+            "value": "First payment rejected*"
+          },
+          "font": {
+            "value": "Segoe UI"
+          },
+          "fontSize": {
+            "value": 20
+          },
+          "fill": {
+            "value": "#415866"
+          },
+          "fontWeight": {
+            "value": 500
+          },
+          "align": {
+            "value": "right"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      }
+    },
+    {
+      "type": "rule",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 332
+          },
+          "y": {
+            "value": 415
+          },
+          "x2": {
+            "value": 1440
+          },
+          "y2": {
+            "value": 415
+          },
+          "stroke": {
+            "value": "#D9DDD9"
+          },
+          "strokeWidth": {
+            "value": 1
+          }
+        }
+      }
+    },
+    {
+      "type": "rect",
+      "interactive": true,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 326
+          },
+          "y": {
+            "signal": "419+datum.rank*54"
+          },
+          "width": {
+            "value": 1114
+          },
+          "height": {
+            "value": 53
+          },
+          "fill": {
+            "signal": "selected===datum.lead_type?'#F9E4CA':'#FFFDF8'"
+          },
+          "cornerRadius": {
+            "value": 4
+          },
+          "cursor": {
+            "value": "pointer"
+          }
+        }
+      },
+      "from": {
+        "data": "main"
+      },
+      "name": "channelHit"
+    },
+    {
+      "type": "rule",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 332
+          },
+          "y": {
+            "signal": "471+datum.rank*54"
+          },
+          "x2": {
+            "value": 1440
+          },
+          "y2": {
+            "signal": "471+datum.rank*54"
+          },
+          "stroke": {
+            "value": "#D9DDD9"
+          },
+          "strokeWidth": {
+            "value": 1
+          }
+        }
+      },
+      "from": {
+        "data": "main"
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 337
+          },
+          "y": {
+            "signal": "444+datum.rank*54"
+          },
+          "text": {
+            "signal": "(datum.lead_type==='bvMandatory'?'BvMandatory':datum.lead_type==='lead'?'Lead':datum.lead_type==='organic'?'Organic':datum.lead_type==='prescreen'?'Prescreen':datum.lead_type==='rc_returning'?'RC Returning':datum.lead_type==='california'?'California':datum.lead_type)"
+          },
+          "font": {
+            "value": "Segoe UI"
+          },
+          "fontSize": {
+            "value": 23
+          },
+          "fill": {
+            "value": "#17364A"
+          },
+          "fontWeight": {
+            "value": 700
+          },
+          "align": {
+            "value": "left"
+          },
+          "baseline": {
+            "value": "middle"
+          },
+          "opacity": {
+            "signal": "selected==='all'||selected===datum.lead_type?1:0.28"
+          }
+        }
+      },
+      "from": {
+        "data": "main"
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 650
+          },
+          "y": {
+            "signal": "444+datum.rank*54"
+          },
+          "text": {
+            "signal": "format(datum.f,',.0f')"
+          },
+          "font": {
+            "value": "Segoe UI"
+          },
+          "fontSize": {
+            "value": 23
+          },
+          "fill": {
+            "value": "#17364A"
+          },
+          "fontWeight": {
+            "value": 500
+          },
+          "align": {
+            "value": "right"
+          },
+          "baseline": {
+            "value": "middle"
+          },
+          "opacity": {
+            "signal": "selected==='all'||selected===datum.lead_type?1:0.28"
+          }
+        }
+      },
+      "from": {
+        "data": "main"
+      }
+    },
+    {
+      "type": "rect",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 720
+          },
+          "y": {
+            "signal": "444+datum.rank*54-5"
+          },
+          "width": {
+            "value": 95
+          },
+          "height": {
+            "value": 10
+          },
+          "fill": {
+            "value": "#E0E5E6"
+          },
+          "cornerRadius": {
+            "value": 4
+          },
+          "opacity": {
+            "signal": "selected==='all'||selected===datum.lead_type?1:0.28"
+          }
+        }
+      },
+      "from": {
+        "data": "main"
+      }
+    },
+    {
+      "type": "rect",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 720
+          },
+          "y": {
+            "signal": "444+datum.rank*54-5"
+          },
+          "width": {
+            "signal": "95*max(0,datum.paidRate)"
+          },
+          "height": {
+            "value": 10
+          },
+          "fill": {
+            "value": "#397BA5"
+          },
+          "cornerRadius": {
+            "value": 4
+          },
+          "opacity": {
+            "signal": "selected==='all'||selected===datum.lead_type?1:0.28"
+          }
+        }
+      },
+      "from": {
+        "data": "main"
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 885
+          },
+          "y": {
+            "signal": "444+datum.rank*54"
+          },
+          "text": {
+            "signal": "isValid(datum.paidRate)?format(datum.paidRate,'.1%'):'—'"
+          },
+          "font": {
+            "value": "Segoe UI"
+          },
+          "fontSize": {
+            "value": 23
+          },
+          "fill": {
+            "value": "#17364A"
+          },
+          "fontWeight": {
+            "value": 500
+          },
+          "align": {
+            "value": "right"
+          },
+          "baseline": {
+            "value": "middle"
+          },
+          "opacity": {
+            "signal": "selected==='all'||selected===datum.lead_type?1:0.28"
+          }
+        }
+      },
+      "from": {
+        "data": "main"
+      }
+    },
+    {
+      "type": "rect",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 960
+          },
+          "y": {
+            "signal": "444+datum.rank*54-5"
+          },
+          "width": {
+            "value": 95
+          },
+          "height": {
+            "value": 10
+          },
+          "fill": {
+            "value": "#E0E5E6"
+          },
+          "cornerRadius": {
+            "value": 4
+          },
+          "opacity": {
+            "signal": "selected==='all'||selected===datum.lead_type?1:0.28"
+          }
+        }
+      },
+      "from": {
+        "data": "main"
+      }
+    },
+    {
+      "type": "rect",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 960
+          },
+          "y": {
+            "signal": "444+datum.rank*54-5"
+          },
+          "width": {
+            "signal": "95*max(0,datum.colRate)"
+          },
+          "height": {
+            "value": 10
+          },
+          "fill": {
+            "value": "#BE6734"
+          },
+          "cornerRadius": {
+            "value": 4
+          },
+          "opacity": {
+            "signal": "selected==='all'||selected===datum.lead_type?1:0.28"
+          }
+        }
+      },
+      "from": {
+        "data": "main"
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 1125
+          },
+          "y": {
+            "signal": "444+datum.rank*54"
+          },
+          "text": {
+            "signal": "isValid(datum.colRate)?format(datum.colRate,'.1%'):'—'"
+          },
+          "font": {
+            "value": "Segoe UI"
+          },
+          "fontSize": {
+            "value": 23
+          },
+          "fill": {
+            "value": "#17364A"
+          },
+          "fontWeight": {
+            "value": 500
+          },
+          "align": {
+            "value": "right"
+          },
+          "baseline": {
+            "value": "middle"
+          },
+          "opacity": {
+            "signal": "selected==='all'||selected===datum.lead_type?1:0.28"
+          }
+        }
+      },
+      "from": {
+        "data": "main"
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 1440
+          },
+          "y": {
+            "signal": "444+datum.rank*54"
+          },
+          "text": {
+            "signal": "isValid(datum.rejRate)?format(datum.rejRate,'.1%'):'—'"
+          },
+          "font": {
+            "value": "Segoe UI"
+          },
+          "fontSize": {
+            "value": 23
+          },
+          "fill": {
+            "value": "#17364A"
+          },
+          "fontWeight": {
+            "value": 500
+          },
+          "align": {
+            "value": "right"
+          },
+          "baseline": {
+            "value": "middle"
+          },
+          "opacity": {
+            "signal": "selected==='all'||selected===datum.lead_type?1:0.28"
+          }
+        }
+      },
+      "from": {
+        "data": "main"
+      }
+    },
+    {
+      "type": "rect",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 1480
+          },
+          "y": {
+            "value": 365
+          },
+          "width": {
+            "value": 385
+          },
+          "height": {
+            "value": 389
+          },
+          "fill": {
+            "value": {
+              "gradient": "linear",
+              "x1": 0,
+              "y1": 0,
+              "x2": 1,
+              "y2": 1,
+              "stops": [
+                {
+                  "offset": 0,
+                  "color": "#F8E0C7"
+                },
+                {
+                  "offset": 1,
+                  "color": "#F0C49A"
+                }
+              ]
+            }
+          },
+          "cornerRadius": {
+            "value": 14
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 1672.5
+          },
+          "y": {
+            "value": 476
+          },
+          "text": {
+            "signal": "isValid(bv.colRate)?format(bv.colRate,'.1%'):'—'"
+          },
+          "font": {
+            "value": "Cambria"
+          },
+          "fontSize": {
+            "value": 80
+          },
+          "fill": {
+            "value": "#9C4B29"
+          },
+          "fontWeight": {
+            "value": "normal"
+          },
+          "align": {
+            "value": "center"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 1672.5
+          },
+          "y": {
+            "value": 537
+          },
+          "text": {
+            "value": "BvMandatory"
+          },
+          "font": {
+            "value": "Segoe UI"
+          },
+          "fontSize": {
+            "value": 26
+          },
+          "fill": {
+            "value": "#405764"
+          },
+          "fontWeight": {
+            "value": "bold"
+          },
+          "align": {
+            "value": "center"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 1672.5
+          },
+          "y": {
+            "value": 568
+          },
+          "text": {
+            "value": "in collection"
+          },
+          "font": {
+            "value": "Segoe UI"
+          },
+          "fontSize": {
+            "value": 26
+          },
+          "fill": {
+            "value": "#405764"
+          },
+          "fontWeight": {
+            "value": "bold"
+          },
+          "align": {
+            "value": "center"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 1672.5
+          },
+          "y": {
+            "value": 620
+          },
+          "text": {
+            "value": "Highest observed collection"
+          },
+          "font": {
+            "value": "Segoe UI"
+          },
+          "fontSize": {
+            "value": 21
+          },
+          "fill": {
+            "value": "#405764"
+          },
+          "fontWeight": {
+            "value": "normal"
+          },
+          "align": {
+            "value": "center"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 1672.5
+          },
+          "y": {
+            "value": 646
+          },
+          "text": {
+            "value": "share among the six main"
+          },
+          "font": {
+            "value": "Segoe UI"
+          },
+          "fontSize": {
+            "value": 21
+          },
+          "fill": {
+            "value": "#405764"
+          },
+          "fontWeight": {
+            "value": "normal"
+          },
+          "align": {
+            "value": "center"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 1672.5
+          },
+          "y": {
+            "value": 672
+          },
+          "text": {
+            "value": "lead types."
+          },
+          "font": {
+            "value": "Segoe UI"
+          },
+          "fontSize": {
+            "value": 21
+          },
+          "fill": {
+            "value": "#405764"
+          },
+          "fontWeight": {
+            "value": "normal"
+          },
+          "align": {
+            "value": "center"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      }
+    },
+    {
+      "type": "rect",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 300
+          },
+          "y": {
+            "value": 800
+          },
+          "width": {
+            "value": 1590
+          },
+          "height": {
+            "value": 603
+          },
+          "fill": {
+            "value": "#FFFDF8"
+          },
+          "cornerRadius": {
+            "value": 15
+          },
+          "stroke": {
+            "value": "#D9DDD9"
+          },
+          "strokeWidth": {
+            "value": 1
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 326
+          },
+          "y": {
+            "value": 842
+          },
+          "text": {
+            "value": "Performance by cohort"
+          },
+          "font": {
+            "value": "Georgia"
+          },
+          "fontSize": {
+            "value": 39
+          },
+          "fill": {
+            "value": "#17364A"
+          },
+          "fontWeight": {
+            "value": "normal"
+          },
+          "align": {
+            "value": "left"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 1860
+          },
+          "y": {
+            "value": 842
+          },
+          "text": {
+            "value": "Application cohort net cash proxy · USD millions"
+          },
+          "font": {
+            "value": "Segoe UI"
+          },
+          "fontSize": {
+            "value": 18
+          },
+          "fill": {
+            "value": "#415866"
+          },
+          "fontWeight": {
+            "value": "normal"
+          },
+          "align": {
+            "value": "right"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      }
+    },
+    {
+      "type": "symbol",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 336
+          },
+          "y": {
+            "value": 893
+          },
+          "size": {
+            "value": 115
+          },
+          "shape": {
+            "value": "circle"
+          },
+          "fill": {
+            "value": "#153D60"
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 351
+          },
+          "y": {
+            "value": 893
+          },
+          "text": {
+            "value": "Before July 2016"
+          },
+          "font": {
+            "value": "Segoe UI"
+          },
+          "fontSize": {
+            "value": 19
+          },
+          "fill": {
+            "value": "#415866"
+          },
+          "fontWeight": {
+            "value": 500
+          },
+          "align": {
+            "value": "left"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      }
+    },
+    {
+      "type": "symbol",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 585
+          },
+          "y": {
+            "value": 893
+          },
+          "size": {
+            "value": 115
+          },
+          "shape": {
+            "value": "circle"
+          },
+          "fill": {
+            "value": "#5493B1"
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 600
+          },
+          "y": {
+            "value": 893
+          },
+          "text": {
+            "value": "July 2016 and later"
+          },
+          "font": {
+            "value": "Segoe UI"
+          },
+          "fontSize": {
+            "value": 19
+          },
+          "fill": {
+            "value": "#415866"
+          },
+          "fontWeight": {
+            "value": 500
+          },
+          "align": {
+            "value": "left"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      }
+    },
+    {
+      "type": "symbol",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 850
+          },
+          "y": {
+            "value": 893
+          },
+          "size": {
+            "value": 175
+          },
+          "shape": {
+            "value": "circle"
+          },
+          "fill": {
+            "value": "#5493B1"
+          },
+          "stroke": {
+            "value": "#C16B34"
+          },
+          "strokeWidth": {
+            "value": 3
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 866
+          },
+          "y": {
+            "value": 893
+          },
+          "text": {
+            "value": "Largest shortfall"
+          },
+          "font": {
+            "value": "Segoe UI"
+          },
+          "fontSize": {
+            "value": 19
+          },
+          "fill": {
+            "value": "#415866"
+          },
+          "fontWeight": {
+            "value": 500
+          },
+          "align": {
+            "value": "left"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      }
+    },
+    {
+      "type": "rule",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "signal": "scale('cash',datum.x)"
+          },
+          "y": {
+            "value": 932
+          },
+          "x2": {
+            "signal": "scale('cash',datum.x)"
+          },
+          "y2": {
+            "value": 1250
+          },
+          "stroke": {
+            "value": "#E1E4E5"
+          },
+          "strokeWidth": {
+            "value": 1
+          }
+        }
+      },
+      "from": {
+        "data": "ticks"
+      }
+    },
+    {
+      "type": "rule",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "signal": "scale('cash',0)"
+          },
+          "x2": {
+            "signal": "scale('cash',0)"
+          },
+          "y": {
+            "value": 932
+          },
+          "y2": {
+            "value": 1250
+          },
+          "stroke": {
+            "value": "#587284"
+          },
+          "strokeWidth": {
+            "value": 2
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "signal": "scale('cash',datum.x)"
+          },
+          "y": {
+            "value": 1274
+          },
+          "text": {
+            "signal": "datum.x===0?'$0':(datum.x<0?'−$':'$')+format(abs(datum.x)/1e6,'.0f')+'M'"
+          },
+          "font": {
+            "value": "Segoe UI"
+          },
+          "fontSize": {
+            "value": 18
+          },
+          "fill": {
+            "value": "#415866"
+          },
+          "fontWeight": {
+            "value": 500
+          },
+          "align": {
+            "value": "center"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      },
+      "from": {
+        "data": "ticks"
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 337
+          },
+          "y": {
+            "signal": "(953+datum.rank*64.5)+12"
+          },
+          "text": {
+            "signal": "(datum.lead_type==='bvMandatory'?'BvMandatory':datum.lead_type==='lead'?'Lead':datum.lead_type==='organic'?'Organic':datum.lead_type==='prescreen'?'Prescreen':datum.lead_type==='rc_returning'?'RC Returning':datum.lead_type==='california'?'California':datum.lead_type)"
+          },
+          "font": {
+            "value": "Segoe UI"
+          },
+          "fontSize": {
+            "value": 21
+          },
+          "fill": {
+            "value": "#17364A"
+          },
+          "fontWeight": {
+            "value": 500
+          },
+          "align": {
+            "value": "left"
+          },
+          "baseline": {
+            "value": "middle"
+          },
+          "opacity": {
+            "signal": "selected==='all'||selected===datum.lead_type?1:0.28"
+          }
+        }
+      },
+      "from": {
+        "data": "cohortLabels"
+      }
+    },
+    {
+      "type": "rule",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "signal": "scale('cash',datum.earlyVal)"
+          },
+          "y": {
+            "signal": "(946+datum.rank*64.5)+12"
+          },
+          "x2": {
+            "signal": "scale('cash',datum.lateVal)"
+          },
+          "y2": {
+            "signal": "(960+datum.rank*64.5)+12"
+          },
+          "stroke": {
+            "value": "#7895A5"
+          },
+          "strokeWidth": {
+            "value": 1.8
+          },
+          "opacity": {
+            "signal": "selected==='all'||selected===datum.lead_type?1:0.28"
+          }
+        }
+      },
+      "from": {
+        "data": "links"
+      }
+    },
+    {
+      "type": "symbol",
+      "interactive": true,
+      "encode": {
+        "update": {
+          "x": {
+            "signal": "scale('cash',datum.net)"
+          },
+          "y": {
+            "signal": "(datum.early?946+datum.rank*64.5:960+datum.rank*64.5)+12"
+          },
+          "size": {
+            "value": 235
+          },
+          "shape": {
+            "value": "circle"
+          },
+          "fill": {
+            "signal": "datum.early?'#153D60':'#5493B1'"
+          },
+          "stroke": {
+            "signal": "datum.lead_type==='lead'&&!datum.early?'#C16B34':'#FFFDF8'"
+          },
+          "strokeWidth": {
+            "signal": "datum.lead_type==='lead'&&!datum.early?4:2"
+          },
+          "opacity": {
+            "signal": "selected==='all'||selected===datum.lead_type?1:0.28"
+          },
+          "cursor": {
+            "value": "pointer"
+          },
+          "tooltip": {
+            "signal": "{'Lead type':(datum.lead_type==='bvMandatory'?'BvMandatory':datum.lead_type==='lead'?'Lead':datum.lead_type==='organic'?'Organic':datum.lead_type==='prescreen'?'Prescreen':datum.lead_type==='rc_returning'?'RC Returning':datum.lead_type==='california'?'California':datum.lead_type),'Cohort':datum.cohort,'Net cash proxy':format(datum.net,'$,.2f')}"
+          }
+        }
+      },
+      "from": {
+        "data": "cohortPoints"
+      },
+      "name": "cohortPoint"
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 1440
+          },
+          "y": {
+            "signal": "(datum.early?941+datum.rank*64.5:963+datum.rank*64.5)+12"
+          },
+          "text": {
+            "signal": "(datum.net<0?'−$':'+$')+format(abs(datum.net)/1e6,'.2f')+'M'"
+          },
+          "font": {
+            "value": "Segoe UI"
+          },
+          "fontSize": {
+            "value": 18
+          },
+          "fill": {
+            "signal": "datum.lead_type==='lead'&&!datum.early?'#9C4B29':datum.early?'#153D60':'#376D80'"
+          },
+          "fontWeight": {
+            "signal": "datum.lead_type==='lead'&&!datum.early?700:500"
+          },
+          "align": {
+            "value": "right"
+          },
+          "baseline": {
+            "value": "middle"
+          },
+          "opacity": {
+            "signal": "selected==='all'||selected===datum.lead_type?1:0.28"
+          }
+        }
+      },
+      "from": {
+        "data": "cohortPoints"
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 337
+          },
+          "y": {
+            "value": 1325
+          },
+          "text": {
+            "value": "July 2016 is an analytical cut-off, not a maturity date. Cohorts have different follow-up durations."
+          },
+          "font": {
+            "value": "Segoe UI"
+          },
+          "fontSize": {
+            "value": 18
+          },
+          "fill": {
+            "value": "#415866"
+          },
+          "fontWeight": {
+            "value": "normal"
+          },
+          "align": {
+            "value": "left"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 337
+          },
+          "y": {
+            "value": 1356
+          },
+          "text": {
+            "value": "No earlier records for RC Returning. Missing cohort values are not treated as zero."
+          },
+          "font": {
+            "value": "Segoe UI"
+          },
+          "fontSize": {
+            "value": 18
+          },
+          "fill": {
+            "value": "#415866"
+          },
+          "fontWeight": {
+            "value": "normal"
+          },
+          "align": {
+            "value": "left"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      }
+    },
+    {
+      "type": "rect",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 1480
+          },
+          "y": {
+            "value": 878
+          },
+          "width": {
+            "value": 385
+          },
+          "height": {
+            "value": 501
+          },
+          "fill": {
+            "value": {
+              "gradient": "linear",
+              "x1": 0,
+              "y1": 0,
+              "x2": 1,
+              "y2": 1,
+              "stops": [
+                {
+                  "offset": 0,
+                  "color": "#12334D"
+                },
+                {
+                  "offset": 1,
+                  "color": "#285E82"
+                }
+              ]
+            }
+          },
+          "cornerRadius": {
+            "value": 14
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 1504
+          },
+          "y": {
+            "value": 914
+          },
+          "text": {
+            "value": "Portfolio reconciliation"
+          },
+          "font": {
+            "value": "Segoe UI"
+          },
+          "fontSize": {
+            "value": 25
+          },
+          "fill": {
+            "value": "#FFF7EA"
+          },
+          "fontWeight": {
+            "value": "bold"
+          },
+          "align": {
+            "value": "left"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 1504
+          },
+          "y": {
+            "signal": "(952+datum.i*73)+14"
+          },
+          "text": {
+            "field": "label"
+          },
+          "font": {
+            "value": "Segoe UI"
+          },
+          "fontSize": {
+            "value": 19
+          },
+          "fill": {
+            "value": "#D8E6EF"
+          },
+          "fontWeight": {
+            "value": "normal"
+          },
+          "align": {
+            "value": "left"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      },
+      "from": {
+        "data": "recon"
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 1840
+          },
+          "y": {
+            "signal": "(980+datum.i*73)+14"
+          },
+          "text": {
+            "signal": "(datum.sign<0?'−$':'$')+format(abs(tot[datum.key])/1e6,'.2f')+'M'"
+          },
+          "font": {
+            "value": "Cambria"
+          },
+          "fontSize": {
+            "value": 32
+          },
+          "fill": {
+            "value": "#FFF7EA"
+          },
+          "fontWeight": {
+            "value": "normal"
+          },
+          "align": {
+            "value": "right"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      },
+      "from": {
+        "data": "recon"
+      }
+    },
+    {
+      "type": "rule",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 1504
+          },
+          "y": {
+            "signal": "(1001+datum.i*73)+14"
+          },
+          "x2": {
+            "value": 1840
+          },
+          "y2": {
+            "signal": "(1001+datum.i*73)+14"
+          },
+          "stroke": {
+            "value": "#56758C"
+          },
+          "strokeWidth": {
+            "value": 1
+          }
+        }
+      },
+      "from": {
+        "data": "recon"
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 1504
+          },
+          "y": {
+            "value": 1207
+          },
+          "text": {
+            "value": "Net cash proxy"
+          },
+          "font": {
+            "value": "Segoe UI"
+          },
+          "fontSize": {
+            "value": 21
+          },
+          "fill": {
+            "value": "#FFF7EA"
+          },
+          "fontWeight": {
+            "value": "bold"
+          },
+          "align": {
+            "value": "left"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 1840
+          },
+          "y": {
+            "value": 1247
+          },
+          "text": {
+            "signal": "(tot.net<0?'−$':'$')+format(abs(tot.net)/1e6,'.2f')+'M'"
+          },
+          "font": {
+            "value": "Cambria"
+          },
+          "fontSize": {
+            "value": 49
+          },
+          "fill": {
+            "value": "#F2B47E"
+          },
+          "fontWeight": {
+            "value": "normal"
+          },
+          "align": {
+            "value": "right"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 1504
+          },
+          "y": {
+            "value": 1314
+          },
+          "text": {
+            "value": "Not profit or verified cash flow."
+          },
+          "font": {
+            "value": "Segoe UI"
+          },
+          "fontSize": {
+            "value": 18
+          },
+          "fill": {
+            "value": "#D8E6EF"
+          },
+          "fontWeight": {
+            "value": "normal"
+          },
+          "align": {
+            "value": "left"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 1504
+          },
+          "y": {
+            "value": 1341
+          },
+          "text": {
+            "value": "Operating costs excluded."
+          },
+          "font": {
+            "value": "Segoe UI"
+          },
+          "fontSize": {
+            "value": 18
+          },
+          "fill": {
+            "value": "#D8E6EF"
+          },
+          "fontWeight": {
+            "value": "normal"
+          },
+          "align": {
+            "value": "left"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 1458
+          },
+          "y": {
+            "value": 161
+          },
+          "text": {
+            "value": "Net cash proxy, not profit."
+          },
+          "font": {
+            "value": "Segoe UI"
+          },
+          "fontSize": {
+            "value": 21
+          },
+          "fill": {
+            "value": "#D8E6EF"
+          },
+          "fontWeight": {
+            "value": "normal"
+          },
+          "align": {
+            "value": "left"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 337
+          },
+          "y": {
+            "value": 759
+          },
+          "text": {
+            "value": "* First payments marked Checked or Rejected only."
+          },
+          "font": {
+            "value": "Segoe UI"
+          },
+          "fontSize": {
+            "value": 18
+          },
+          "fill": {
+            "value": "#415866"
+          },
+          "fontWeight": {
+            "value": "normal"
+          },
+          "align": {
+            "value": "left"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      }
+    },
+    {
+      "type": "rect",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 23
+          },
+          "y": {
+            "value": 320
+          },
+          "width": {
+            "value": 3
+          },
+          "height": {
+            "value": 64
+          },
+          "fill": {
+            "value": "#F2B47E"
+          },
+          "cornerRadius": {
+            "value": 0
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 1516
+          },
+          "y": {
+            "value": 125
+          },
+          "text": {
+            "value": "· July 2016 and later"
+          },
+          "font": {
+            "value": "Segoe UI"
+          },
+          "fontSize": {
+            "value": 22
+          },
+          "fill": {
+            "value": "#D8E6EF"
+          },
+          "fontWeight": {
+            "value": 400
+          },
+          "align": {
+            "value": "left"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 196
+          },
+          "y": {
+            "value": 1398
+          },
+          "text": {
+            "value": "DESIGN | Ihor Prudkyi"
+          },
+          "font": {
+            "value": "Segoe UI"
+          },
+          "fontSize": {
+            "value": 16
+          },
+          "fontWeight": {
+            "value": "normal"
+          },
+          "fill": {
+            "value": "#A8C4D7"
+          },
+          "align": {
+            "value": "right"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        }
+      }
+    },
+    {
+      "type": "path",
+      "interactive": false,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 206
+          },
+          "y": {
+            "value": 1386
+          },
+          "path": {
+            "value": "M10,1 A9,9 0 1,0 10,19 A9,9 0 1,0 10,1 Z M10,9 L10,14 M10,6 L10,6.4"
+          },
+          "strokeWidth": {
+            "value": 2
+          },
+          "strokeCap": {
+            "value": "round"
+          },
+          "strokeJoin": {
+            "value": "round"
+          },
+          "stroke": {
+            "signal": "aboutHover?'#D6E4ED':'#A8C4D7'"
+          }
+        }
+      }
+    },
+    {
+      "type": "rect",
+      "interactive": true,
+      "encode": {
+        "update": {
+          "x": {
+            "value": 196
+          },
+          "y": {
+            "value": 1374
+          },
+          "width": {
+            "value": 40
+          },
+          "height": {
+            "value": 44
+          },
+          "fill": {
+            "value": "#FFFFFF"
+          },
+          "fillOpacity": {
+            "value": 0.001
+          },
+          "cursor": {
+            "value": "help"
+          },
+          "tooltip": {
+            "signal": "{\"Project\": \"Independent case study\", \"Author\": \"Ihor Prudkyi\", \"Dataset period\": \"2014–2017\", \"Data preparation\": \"SQL Server clean layer; test records excluded.\", \"Portfolio coverage\": \"Portfolio totals include all ten lead types.\", \"Displayed channels\": \"Six main channels shown.\", \"Payment status\": \"Checked = recorded payment status.\", \"Rounding\": \"Totals may not add due to rounding.\"}"
+          }
+        }
+      },
+      "name": "aboutInfoHit"
+    }
+  ],
+  "data": [
+    {
+      "name": "dataset"
+    },
+    {
+      "name": "rows",
+      "source": "dataset",
+      "transform": [
+        {
+          "type": "formula",
+          "as": "f",
+          "expr": "isValid(datum['Funded Loans'])?toNumber(datum['Funded Loans']):0"
+        },
+        {
+          "type": "formula",
+          "as": "obs",
+          "expr": "isValid(datum['First Payment Observed'])?toNumber(datum['First Payment Observed']):0"
+        },
+        {
+          "type": "formula",
+          "as": "fund",
+          "expr": "isValid(datum['Funded Amount'])?toNumber(datum['Funded Amount']):0"
+        },
+        {
+          "type": "formula",
+          "as": "checked",
+          "expr": "isValid(datum['Checked Amount'])?toNumber(datum['Checked Amount']):0"
+        },
+        {
+          "type": "formula",
+          "as": "cost",
+          "expr": "isValid(datum['Recorded Lead Cost'])?toNumber(datum['Recorded Lead Cost']):0"
+        },
+        {
+          "type": "formula",
+          "as": "net",
+          "expr": "isValid(datum['Net Cash Proxy'])?toNumber(datum['Net Cash Proxy']):0"
+        },
+        {
+          "type": "formula",
+          "as": "paid",
+          "expr": "datum.f*(isValid(datum['Paid Off Rate'])?toNumber(datum['Paid Off Rate']):0)"
+        },
+        {
+          "type": "formula",
+          "as": "col",
+          "expr": "datum.f*(isValid(datum['Collection Rate'])?toNumber(datum['Collection Rate']):0)"
+        },
+        {
+          "type": "formula",
+          "as": "rej",
+          "expr": "datum.obs*(isValid(datum['First Payment Rejection Rate'])?toNumber(datum['First Payment Rejection Rate']):0)"
+        }
+      ]
+    },
+    {
+      "name": "channels",
+      "source": "rows",
+      "transform": [
+        {
+          "type": "aggregate",
+          "fields": [
+            "f",
+            "paid",
+            "col",
+            "obs",
+            "rej",
+            "fund",
+            "checked",
+            "cost",
+            "net"
+          ],
+          "ops": [
+            "sum",
+            "sum",
+            "sum",
+            "sum",
+            "sum",
+            "sum",
+            "sum",
+            "sum",
+            "sum"
+          ],
+          "as": [
+            "f",
+            "paid",
+            "col",
+            "obs",
+            "rej",
+            "fund",
+            "checked",
+            "cost",
+            "net"
+          ],
+          "groupby": [
+            "lead_type"
+          ]
+        },
+        {
+          "type": "formula",
+          "as": "paidRate",
+          "expr": "datum.f>0?datum.paid/datum.f:null"
+        },
+        {
+          "type": "formula",
+          "as": "colRate",
+          "expr": "datum.f>0?datum.col/datum.f:null"
+        },
+        {
+          "type": "formula",
+          "as": "rejRate",
+          "expr": "datum.obs>0?datum.rej/datum.obs:null"
+        }
+      ]
+    },
+    {
+      "name": "main",
+      "source": "channels",
+      "transform": [
+        {
+          "type": "filter",
+          "expr": "indexof([\"bvMandatory\", \"lead\", \"organic\", \"prescreen\", \"rc_returning\", \"california\"],datum.lead_type)>=0"
+        },
+        {
+          "type": "formula",
+          "as": "rank",
+          "expr": "indexof([\"bvMandatory\", \"lead\", \"organic\", \"prescreen\", \"rc_returning\", \"california\"],datum.lead_type)"
+        }
+      ]
+    },
+    {
+      "name": "totals",
+      "source": "rows",
+      "transform": [
+        {
+          "type": "aggregate",
+          "fields": [
+            "f",
+            "paid",
+            "col",
+            "obs",
+            "rej",
+            "fund",
+            "checked",
+            "cost",
+            "net"
+          ],
+          "ops": [
+            "sum",
+            "sum",
+            "sum",
+            "sum",
+            "sum",
+            "sum",
+            "sum",
+            "sum",
+            "sum"
+          ],
+          "as": [
+            "f",
+            "paid",
+            "col",
+            "obs",
+            "rej",
+            "fund",
+            "checked",
+            "cost",
+            "net"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "bv",
+      "source": "channels",
+      "transform": [
+        {
+          "type": "filter",
+          "expr": "datum.lead_type==='bvMandatory'"
+        }
+      ]
+    },
+    {
+      "name": "filters",
+      "values": [
+        {
+          "key": "all",
+          "label": "All lead types",
+          "i": 0
+        },
+        {
+          "key": "bvMandatory",
+          "label": "BvMandatory",
+          "i": 1
+        },
+        {
+          "key": "lead",
+          "label": "Lead",
+          "i": 2
+        },
+        {
+          "key": "organic",
+          "label": "Organic",
+          "i": 3
+        },
+        {
+          "key": "prescreen",
+          "label": "Prescreen",
+          "i": 4
+        },
+        {
+          "key": "rc_returning",
+          "label": "RC Returning",
+          "i": 5
+        },
+        {
+          "key": "california",
+          "label": "California",
+          "i": 6
+        }
+      ]
+    },
+    {
+      "name": "cohortPoints",
+      "source": "rows",
+      "transform": [
+        {
+          "type": "filter",
+          "expr": "indexof([\"organic\", \"prescreen\", \"rc_returning\", \"bvMandatory\", \"lead\"],datum.lead_type)>=0 && indexof([\"Before July 2016\",\"July 2016 and later\"],datum.cohort)>=0"
+        },
+        {
+          "type": "aggregate",
+          "fields": [
+            "net"
+          ],
+          "ops": [
+            "sum"
+          ],
+          "as": [
+            "net"
+          ],
+          "groupby": [
+            "lead_type",
+            "cohort"
+          ]
+        },
+        {
+          "type": "formula",
+          "as": "rank",
+          "expr": "indexof([\"organic\", \"prescreen\", \"rc_returning\", \"bvMandatory\", \"lead\"],datum.lead_type)"
+        },
+        {
+          "type": "formula",
+          "as": "early",
+          "expr": "datum.cohort==='Before July 2016'"
+        },
+        {
+          "type": "formula",
+          "as": "earlyVal",
+          "expr": "datum.early?datum.net:0"
+        },
+        {
+          "type": "formula",
+          "as": "lateVal",
+          "expr": "datum.early?0:datum.net"
+        },
+        {
+          "type": "formula",
+          "as": "earlyN",
+          "expr": "datum.early?1:0"
+        },
+        {
+          "type": "formula",
+          "as": "lateN",
+          "expr": "datum.early?0:1"
+        }
+      ]
+    },
+    {
+      "name": "links",
+      "source": "cohortPoints",
+      "transform": [
+        {
+          "type": "aggregate",
+          "fields": [
+            "earlyVal",
+            "lateVal",
+            "earlyN",
+            "lateN"
+          ],
+          "ops": [
+            "sum",
+            "sum",
+            "sum",
+            "sum"
+          ],
+          "as": [
+            "earlyVal",
+            "lateVal",
+            "earlyN",
+            "lateN"
+          ],
+          "groupby": [
+            "lead_type",
+            "rank"
+          ]
+        },
+        {
+          "type": "filter",
+          "expr": "datum.earlyN>0&&datum.lateN>0"
+        }
+      ]
+    },
+    {
+      "name": "cohortLabels",
+      "values": [
+        {
+          "lead_type": "organic",
+          "rank": 0
+        },
+        {
+          "lead_type": "prescreen",
+          "rank": 1
+        },
+        {
+          "lead_type": "rc_returning",
+          "rank": 2
+        },
+        {
+          "lead_type": "bvMandatory",
+          "rank": 3
+        },
+        {
+          "lead_type": "lead",
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "name": "ticks",
+      "values": [
+        {
+          "x": -5000000
+        },
+        {
+          "x": -4000000
+        },
+        {
+          "x": -3000000
+        },
+        {
+          "x": -2000000
+        },
+        {
+          "x": -1000000
+        },
+        {
+          "x": 0
+        },
+        {
+          "x": 1000000
+        }
+      ]
+    },
+    {
+      "name": "recon",
+      "values": [
+        {
+          "label": "Checked payments",
+          "key": "checked",
+          "sign": 1,
+          "i": 0
+        },
+        {
+          "label": "Less funded amount",
+          "key": "fund",
+          "sign": -1,
+          "i": 1
+        },
+        {
+          "label": "Less recorded lead cost",
+          "key": "cost",
+          "sign": -1,
+          "i": 2
+        }
+      ]
+    },
+    {
+      "name": "leadLater",
+      "source": "cohortPoints",
+      "transform": [
+        {
+          "type": "filter",
+          "expr": "datum.lead_type==='lead' && datum.cohort==='July 2016 and later'"
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "name": "selected",
+      "value": "all",
+      "on": [
+        {
+          "events": "@leadFilter:click",
+          "update": "datum.key"
+        },
+        {
+          "events": "@channelHit:click, @cohortPoint:click",
+          "update": "selected===datum.lead_type?'all':datum.lead_type"
+        }
+      ]
+    },
+    {
+      "name": "tot",
+      "update": "length(data('totals'))?data('totals')[0]:{f:0,paid:0,col:0,obs:0,rej:0,fund:0,checked:0,cost:0,net:0}"
+    },
+    {
+      "name": "bv",
+      "update": "length(data('bv'))?data('bv')[0]:{f:0,colRate:null}"
+    },
+    {
+      "name": "aboutHover",
+      "value": false,
+      "on": [
+        {
+          "events": "@aboutInfoHit:mouseover",
+          "update": "true"
+        },
+        {
+          "events": "@aboutInfoHit:mouseout",
+          "update": "false"
+        }
+      ]
+    }
+  ],
+  "scales": [
+    {
+      "name": "cash",
+      "type": "linear",
+      "domain": [
+        -5200000,
+        1350000
+      ],
+      "range": [
+        490,
+        1330
+      ],
+      "zero": false,
+      "nice": false
+    }
+  ]
+}
