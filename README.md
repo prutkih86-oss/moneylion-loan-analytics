@@ -29,6 +29,25 @@ The analysis follows the lending lifecycle from marketing acquisition to funded 
 
 These findings identify channels and cohorts for further investigation, rather than establishing causal effects or recommending changes to lending or marketing policy.
 
+## Dashboard Preview
+
+Dashboard screenshots will be published in the `screenshots/` directory:
+
+- [Marketing Acquisition](screenshots/marketing_acquisition.png) — preview pending upload.
+- [Loan Performance](screenshots/loan_performance.png) — preview pending upload.
+
+## Repository Structure
+
+```text
+moneylion-loan-analytics/
+├── README.md
+├── sql/          # SQL scripts 01–06
+├── deneb/        # Vega specifications for both dashboards
+└── screenshots/  # Dashboard previews
+```
+
+The Power BI project file (.pbix) is available upon request.
+
 ## Power BI dashboards
 
 ### Marketing Acquisition — From acquisition to funding
