@@ -151,22 +151,22 @@ These SQL-validated control totals provide the reconciliation baseline for the P
 
 | Lead type | Applications | Funding rate | Lead cost per funded loan | Funded loans in collection |
 |---|---:|---:|---:|---:|
-| bvMandatory | 475,000 | 3.49% | $133.45 | 55.0% |
-| lead | 72,673 | 15.92% | $195.00 | 38.5% |
-| organic | 22,850 | 33.25% | $1.03 | 32.9% |
-| prescreen | 4,515 | 28.95% | $0.00* | 43.0% |
-| rc_returning | 2,069 | 89.08% | $0.00* | 14.2% |
-| california | 479 | 10.23% | $1,262.67 | 30.6% |
+| BvMandatory | 475,000 | 3.49% | $133.45 | 55.0% |
+| Lead | 72,673 | 15.92% | $195.00 | 38.5% |
+| Organic | 22,850 | 33.25% | $1.03 | 32.9% |
+| Prescreen | 4,515 | 28.95% | $0.00* | 43.0% |
+| RC Returning | 2,069 | 89.08% | $0.00* | 14.2% |
+| California | 479 | 10.23% | $1,262.67 | 30.6% |
 
 *Zero recorded lead cost does not demonstrate cost-free acquisition.*
 
 ### Observations
 
-- `bvMandatory` accounts for approximately 82% of applications, but its funding rate is 3.49%.
-- `organic` combines a higher funding rate with much lower recorded lead cost per funded loan than `bvMandatory` or `lead`.
-- `bvMandatory` has the highest observed collection share among the six largest lead types. Differences in loan age and borrower mix may contribute.
-- `rc_returning` has a high funding rate, but returning customers should not be treated as directly comparable to newly acquired leads.
-- `california` has a high recorded lead cost per funded loan and only 49 funded loans, so the sample is limited.
+- BvMandatory accounts for approximately 82% of applications, but its funding rate is 3.49%.
+- Organic combines a higher funding rate with much lower recorded lead cost per funded loan than BvMandatory or Lead.
+- BvMandatory has the highest observed collection share among the six largest lead types. Differences in loan age and borrower mix may contribute.
+- RC Returning has a high funding rate, but returning customers should not be treated as directly comparable to newly acquired leads.
+- California has a high recorded lead cost per funded loan and only 49 funded loans, so the sample is limited.
 
 ## Net cash proxy by application cohort
 
@@ -174,13 +174,13 @@ The proxy is the amount of payments recorded with status `Checked` for funded lo
 
 | Lead type | Before July 2016 | July 2016 and later |
 |---|---:|---:|
-| organic | +$1.08M | -$0.12M |
-| prescreen | +$0.15M | -$0.18M |
-| lead | +$0.07M | -$4.80M |
-| bvMandatory | -$0.14M | -$1.58M |
-| rc_returning | No records | +$0.05M |
+| Organic | +$1.08M | -$0.12M |
+| Prescreen | +$0.15M | -$0.18M |
+| Lead | +$0.07M | -$4.80M |
+| BvMandatory | -$0.14M | -$1.58M |
+| RC Returning | No records | +$0.05M |
 
-Comparing cohorts reveals why a single aggregate proxy can be misleading. The earlier `lead` cohort is close to zero, while the newer cohort has a much lower observed proxy. Differences in follow-up duration and cohort size, as well as portfolio composition, may contribute.
+Comparing cohorts reveals why a single aggregate proxy can be misleading. The earlier Lead cohort is close to zero, while the newer cohort has a much lower observed proxy. Differences in follow-up duration and cohort size, as well as portfolio composition, may contribute.
 
 ## Metric definitions and limitations
 
