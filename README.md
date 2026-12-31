@@ -63,7 +63,7 @@ Observed loan status outcomes, collection rates, first-payment rejection rates, 
 
 Both pages use custom **Deneb (Vega)** visuals, with consistent navigation, lead-type highlighting and shared visual conventions. Portfolio totals include all ten lead types; the main comparisons show six.
 
-**Project status:** SQL analysis and the two-page Power BI report are complete. Report assets and clean dashboard previews will be added to the repository separately. Automated staging initialization and loading remain outside the current reproducible scope.
+**Project status:** Complete. The SQL scripts (01–06), the two-page Power BI report, the Deneb (Vega) specifications and the dashboard previews are included in this repository.
 
 ## Data
 
@@ -92,14 +92,14 @@ CSV files
 
 | Script | Purpose | Status |
 |---|---|---|
-| `01_create_database.sql` | Database initialization | Planned |
-| `02_load_staging.sql` | Reproducible staging table creation and CSV loading | Planned |
+| `01_create_database.sql` | Database initialization | Complete |
+| `02_load_staging.sql` | Reproducible staging table creation and CSV loading | Complete |
 | `03_data_quality_audit.sql` | Read-only data profiling and quality checks | Complete |
 | `04_create_clean_layer.sql` | Typed clean tables, keys, validation | Complete |
 | `05_marketing_funnel.sql` | Funnel, recorded lead costs, outcomes and cohort analysis | Complete |
 | `06_powerbi_views.sql` | SQL views for the initial Power BI model | Complete |
 
-The original staging tables (`stg_loan`, `stg_payment`, `stg_clarity`) were loaded using the SSMS Import Flat File wizard and `BULK INSERT`. Reproducible initialization and loading scripts are not yet included. The clean-layer script rebuilds its output tables; it is not transactional. Staging data remains unchanged.
+Scripts `01` and `02` create the database and the raw-text staging tables (`stg_loan`, `stg_payment`, `stg_clarity`) from the source CSV files; set `@DataDirectory` in `02_load_staging.sql` before running. The original analysis load used the SSMS Import Flat File wizard; script `02` is its reproducible equivalent. The clean-layer script rebuilds its output tables; it is not transactional. Staging data remains unchanged.
 
 ## Data quality findings and decisions
 
@@ -197,13 +197,13 @@ Comparing cohorts reveals why a single aggregate proxy can be misleading. The ea
 ## Reproduction and publication scope
 
 1. Obtain the source CSV files separately and confirm that your use is permitted.
-2. Load the staging tables in SQL Server using the original column names for loan and payment data, and the shortened Clarity column names used in the audit.
-3. Execute scripts 03–06 in order against `MoneyLion_Analytics`.
+2. Extract the three ZIP files into one folder and set `@DataDirectory` in `02_load_staging.sql`.
+3. Execute scripts 01–06 in order.
 4. In Power BI Desktop, import the two SQL views and use the application ID relationship described above.
 5. Reconcile the DAX measures with the SQL-validated baseline before interpreting any visual.
-6. Use the corresponding Deneb Vega specifications for the two dashboard pages once the report assets are available in this repository.
+6. Apply the Vega specifications in `deneb/` to the corresponding Deneb visuals on the two dashboard pages.
 
-The original loading process is documented above; automated staging setup is not included. Report refresh requires access to a compatible SQL Server database. Raw CSV files, credentials and user-level data extracts must not be committed.
+Report refresh requires access to a compatible SQL Server database. Raw CSV files, credentials and user-level data extracts must not be committed.
 
 ## Author
 
